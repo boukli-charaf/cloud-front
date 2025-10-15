@@ -21,7 +21,7 @@ export function Login() {
     try {
       const data = await mutateAsync({ email, password });
       console.log("Login successful:", data);
-      localStorage.setItem("token", data.token);
+      localStorage.setItem("token", data.accessToken);
       // navigate to another page here
       navigate("/dashboard");
     } catch (error) {
